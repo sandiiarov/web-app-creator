@@ -115,3 +115,7 @@ Import generated components from the UI package:
 ```tsx
 import { Button } from '@workspace/ui/components/button'
 ```
+
+---
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
